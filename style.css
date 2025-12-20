@@ -1,0 +1,293 @@
+@charset "UTF-8";
+/* 福まる　CSS　*/
+body {
+    font-family: "Yu Gothic",YuGothic,"ＭＳ Ｐゴシック",Meiryo;
+    font-size: 16px;
+    background-color: beige;
+}
+/* リセット　CSS　*/
+h1,h2,h3,h4,p,ul,li{
+    margin: 0;
+    padding: 0;
+}
+/* Webページのセンタリング　CSS　*/
+#wrap{
+    width:980px;
+    margin:0 auto;
+}
+/* ヘッダー css */
+header {
+    color: black;
+    background-color: rgb(178, 226, 186);
+    overflow: hidden;
+}
+#logo {
+    display: block;
+    margin-left: 10px;
+    
+    float: left;
+    width: 12%;
+}
+#head_meg {
+    margin-top: 20px;
+    
+    float: left;
+}
+h1 {
+    font-size: 28px;
+    color:firebrick;
+}
+
+/* ナビゲーション css */
+nav{
+    padding-left:10px;
+    padding-right:10px;
+}
+nav ul{list-style-type:none;}
+nav li{
+    width:160px;
+    height:60px;
+    float:left;
+}
+nav a{
+    display:block;
+    line-height:60px;
+    text-align:center;
+    color:rgb(226, 91, 38);
+    text-decoration:none;
+    background-image:url(images/va2022-254.png);
+    border: solid 1px;
+}
+nav a:hover{
+    color:crimson;
+    font-weight:bold;
+    background-image:url(images/sweet3-1280x720.png);
+}
+/* メインコンテンツ　CSS　*/
+main {
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    background-color: rgb(188, 223, 144);
+    overflow: hidden;
+}
+h2{
+    font-size: 24px;
+    width: 400px;
+    height: 60px;
+    
+    line-height: 60px;
+    text-align: left;
+    color: black;
+    
+}
+h3 {
+    width: 220px;
+    height: 70px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    line-height: 70px;
+    text-align: center;
+    color: darkred;
+    background-image: url(images/f1302_2.jpg);
+    float:left;
+}
+.margin_p{
+    margin-top: 45px;
+    margin-left: 20px;
+    color: brown;
+    float:left;
+}
+#picup_img {
+    clear: both;
+    margin-right: 20px;
+    float: left;
+}
+#picup_p{
+    width: 440px;
+    height: 280px;
+    padding: 10px;
+    margin-right: 20px;
+    border-radius: 10px;
+    background-color:wheat;
+    float: left;
+}
+h4 {
+    width: 200px;
+    height: 60px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    line-height: 60px;
+    color: darkred;
+    text-align: center;
+    border-radius: 10px;
+    background-image:url(images/sweet40.png);
+}
+#classic {clear: both;}
+.sweets {
+    width: 280px;
+    padding: 10px;
+    margin-right: 20px;
+    border-radius: 10px;
+    background-color:wheat;
+    float: left;
+}
+/* フッター　CSS　*/
+footer{
+    clear: both;
+    padding: 20px;
+    text-align: right;
+    background-color: rgb(178, 226, 186);
+}
+
+/* 問い合わせテーブル */
+table {
+    clear: both;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+th,td{
+    border: 1px solid black;
+    padding: 5px;
+}
+th{
+    width: 200px;
+    background-color: rgb(194, 236, 201);
+    color: rgb(81, 101, 138);
+}
+td{width: 600px;}
+#submit{text-align: right;}
+/* アクセス */
+#map{
+    width: 85%;
+    display: block;
+    margin-top: 20px;
+}
+/* レスポンシブデザイン */
+@media screen and (max-width:979px){
+    #wrap{width:100%}
+    #logo{
+        display: block;
+        margin: 5px auto;
+        float: none;
+    }
+    #head_meg{
+        margin: 0;
+        text-align: center;
+        float: none;
+    }
+    h1{font-size: 20px;}
+    #head_img{
+        width: 100%;
+        height: auto;
+    }
+    nav{
+        width: 100%;
+        padding: 0;
+    }
+    nav li{width: 33.3%}
+    nav a{
+        height: 60px;
+        background-repeat: no-repeat;
+        background-size: 100% 60px;
+    }
+    main{padding: 2%;}
+    h2{
+        font-size: 20px;
+        width: 320px;
+        height: 48px;
+        margin: 15px auto;
+        background-size: contain;
+    }
+    th{
+        width: 25px;
+        min-width: 120px;
+        max-width: 200px;
+    }
+    textarea{width: 95%;}
+}
+
+.main{
+    width: 100%;
+    height: 300px;
+}
+.me{
+    width: 98%;
+}
+
+/***追従するトップへ戻るボタン***/
+#page-top {
+    position: fixed;
+    right: 258px;
+    bottom: 20px;
+    height: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transform: rotate(90deg);
+    font-size: 90%;
+    line-height: 1.5rem;
+    color: #737373;
+    padding: 0 0 0 35px;
+    border-top: solid 1px;
+}
+#page-top::before {
+    content: "";
+    display: block;
+    position: absolute;
+    top: -1px;
+    left: 0px;
+    width: 15px;
+    border-top: solid 1px;
+    transform: rotate(35deg);
+    transform-origin: left top;
+}
+/***トップへ戻るボタンここまで***/
+
+.loading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 10;
+    background-color: papayawhip;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeOut 1.5s 2.5s forwards;
+  }
+  
+  @keyframes fadeOut {
+    0% {
+      opacity: 1;
+    }
+  
+    100% {
+      opacity: 0;
+      visibility: hidden;
+    }
+  }
+  
+  .loading__logo {
+    opacity: 0;
+    animation: logo_fade 2s 0.5s forwards;
+    width: 30%;
+  }
+  
+  @keyframes logo_fade {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+  
+    60% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  
+    100% {
+      opacity: 0;
+    }
+  }
